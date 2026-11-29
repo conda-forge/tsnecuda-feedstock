@@ -1,4 +1,4 @@
-{% set version = "4.2.0" %}
+{% set version = "4.2.1" %}
 
 package:
   name: tsnecuda
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/CannyLab/tsne-cuda/archive/refs/tags/{{ version }}.tar.gz
-  sha256: bbe187ad5e1ed46685def811f79e9ae7f02de496a23ce5258e7cc8d490086a8c
+  sha256: cbdcf9c3ea6d1f1fcaeb77d8c857e284bdd777b8f5618c60881797b4d1d143d9
 
 build:
   number: 0
@@ -42,7 +42,6 @@ requirements:
     - cuda-version {{ cuda_compiler_version }}  # [cuda_compiler_version != "None"]
     - libcublas-dev                             # [cuda_compiler_version != "None"]
     - libcufft-dev                              # [cuda_compiler_version != "None"]
-    - libcusparse-dev                           # [cuda_compiler_version != "None"]
   run:
     - python
     - numpy
